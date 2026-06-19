@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.dark body,
+html.dark body {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  body * { visibility: hidden; }
+  .print-label, .print-label * { visibility: visible; }
+  .print-label { position: absolute; left: 0; top: 0; width: 100mm; height: 50mm; }
+}
+
+.print-only { display: none; }

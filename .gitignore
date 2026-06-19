@@ -1,0 +1,30 @@
+# Backend
+backend/__pycache__/
+backend/**/__pycache__/
+backend/venv/
+backend/.env
+backend/stock_control.db
+backend/.secret_key
+backend/test.db
+backend/.pytest_cache/
+backend/uploads/*
+backend/!uploads/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test
+backend/.pytest_cache/
